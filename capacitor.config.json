@@ -1,0 +1,7 @@
+{
+  "appId": "com.magicpaint.app",
+  "appName": "Magic Paint",
+  "webDir": "www",
+  "backgroundColor": "#0A0A0A",
+  "android": { "allowMixedContent": false }
+}
