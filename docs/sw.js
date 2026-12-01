@@ -1,4 +1,4 @@
-const V='magicpaint-v22-2';
+const V='magicpaint-v22-3';
 const CORE=['./','index.html','app.js','tw.css','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k.startsWith('magicpaint-')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
